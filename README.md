@@ -1,6 +1,6 @@
 this was the project for the course: Data Computation </br>
 dataset used: https://www.kaggle.com/datasets/uciml/forest-cover-type-dataset </br>
-team members: Tibyan Ashraf, Maya Bastawy, Hana Amro, me </br>
+team members: Tibyan Ashraf @Eunoiaex, Maya Bastawy, Hana Amro, me </br>
 my contribution was in the modeling and pca section
 <h1>Forest Cover Type Prediction</h1>
 This project performs a comprehensive data analysis and classification task on the "Forest Cover Type" dataset. The goal is to predict the predominant kind of tree cover (7 possible types) in 30 x 30 meter cells based on cartographic variables such as elevation, slope, and distance to hydrology. The project involves exploratory data analysis (EDA), data cleaning (including handling outliers via IQR clipping), and the development of a machine learning pipeline that includes Principal Component Analysis (PCA) for dimensionality reduction and a Support Vector Classifier (SVC) for final prediction.
